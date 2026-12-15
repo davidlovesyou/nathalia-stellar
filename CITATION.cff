@@ -12,10 +12,22 @@ authors:
     affiliation: Independent Researcher
 license: MIT
 abstract: >-
-  Research software for fitting compact vertical force profiles and
-  reconstructing time-dependent tides from simulated stellar populations.
-  The repository includes examples and a compact numerical audit of the
-  two Nathalia Stellar preprints.
+  Nathalia Stellar is a Python library for fitting compact equations of
+  vertical gravity, estimating the force across a gap in tracer observations
+  and recovering a time-dependent tidal acceleration in simulated stellar
+  populations. It includes an equation search, a neural potential, weak
+  dynamical estimators, four runnable examples and paired numerical checks
+  for two preprints by David Cartagena. The English manuscripts and their
+  Spanish translations describe the same two studies. The reference force
+  experiments use simulations. The Gaia DR4 checks use aggregate velocity
+  statistics and credit ESA/Gaia/DPAC. The separate full supplements are
+  outside this software release. MIT covers the original software. CC BY
+  4.0 covers the author's manuscripts, explanatory material, original figures
+  and simulation tables where applicable. See NOTICE.md for attribution.
+  David Cartagena directed the research. OpenAI Codex (GPT-6) assisted with
+  design, programming, calculations, statistical analysis, numerical checks,
+  literature searches, figures and drafting. The software includes tests
+  against archived results. The preprints have not undergone peer review.
 keywords:
   - stellar dynamics
   - gravitational acceleration
