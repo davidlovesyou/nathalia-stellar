@@ -1,10 +1,10 @@
 # Reproduce the two studies
 
-The repository supports three levels of checking. The four PDFs are two English preprints and their Spanish translations. Software version 0.1.0 accompanies the S117 research record.
+The [S118 preprints](../papers/README.md) use the S117 numerical archives. The four PDFs are two studies in English and Spanish. The tagged [software v0.1.0](https://doi.org/10.5281/zenodo.25234654) preserves the original release. Use this checkout for the additional clean training test in section 4.
 
 ## 1. Check the reported numbers offline
 
-Run `python evidence/check.py` from the checkout. It validates the SHA-256 digests and recomputes counts, median errors and paired comparisons from the [score tables](../evidence/README.md). Its output includes negative controls and comparisons that missed their thresholds. Confidence intervals, the clean coefficient and the Gaia summaries here are archived inputs. To rebuild the front-page figure, install Matplotlib separately and run `python evidence/plot.py`.
+Run `python evidence/check.py` from the checkout. It validates the SHA-256 digests and recomputes counts, median errors and paired comparisons from the [score tables](../evidence/README.md). Its output includes negative controls and comparisons that missed their thresholds. Confidence intervals, the clean coefficient and the Gaia summaries here are archived inputs. With the package and Matplotlib installed, run `python evidence/preview.py` for the bilingual opening graphics or `python evidence/plot.py` for the detailed comparison.
 
 ## 2. Fit an equation or regenerate a simulation
 
@@ -58,4 +58,18 @@ The original supplemental README files specify the complete historical batch sea
 | II · Missing epochs and estimated fields | `time/`, `bridge/` |
 | Both · Figures, manuscript sources and verification | `paper/`, `verify.py`, `SHA256SUMS` |
 
-The original Gaia development selection requires upstream material outside these archives. The public checks use aggregate scores. They cannot reconstruct the original star list. No observation of the Galactic acceleration is inferred from those scores. No survey credentials, live queries, production application, private test split or prior working history are required.
+The original Gaia development selection requires upstream material outside these archives. The public checks use aggregate scores. They cannot reconstruct the original star list. No observation of the Galactic acceleration is inferred from those scores. The documented checks use only the released inputs.
+
+## 4. Retrain the main benchmark from seeds
+
+The [retraining script](../evidence/retrain.py) checks both archive digests and runs their programs in temporary folders. Use the Python 3.11.13 reference environment with both unmodified ZIPs in `archives/`. The shorter inventory check omits training.
+
+```sh
+python -m pip install -r requirements-replay.txt
+python -I -B evidence/retrain.py archives
+python -I -B evidence/retrain.py archives --refit --jobs 6
+```
+
+Training starts without the stored weights. It uses six batches of 36 nominal-noise challenge fields. After both equation searches, the script compares the selected weights, operators, coefficients, scales and exterior errors with their archived counterparts. See [the reference log](../evidence/verification.txt) for the 216 matching networks, 432 equations and 1,944 error values. This check is sensitive to optimizer and numerical library differences across machines. The ten-condition archive contains more fits than this targeted rerun.
+
+The two velocity analyses restart from aggregate counts. The tidal audit verifies the inputs and the fitted operators. A false flag in the velocity results means that a pre-specified scientific criterion was missed. The numerical replay checks whether that outcome was reproduced.
