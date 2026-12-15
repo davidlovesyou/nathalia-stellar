@@ -1,0 +1,201 @@
+{
+  "csv_sha256": {
+    "correction.csv": "53f84b8ff4e4b065e6177ae72986d7973544418fb85e024b35326d6317bc1231",
+    "epochs.csv": "ee36fe92f703ccfe701a877baf790331087ff7a2262801a699f09a50fac68f92",
+    "fields.csv": "e8a675c0b275a49025e26129db660244d669c431794474734e36d8b3a2ab1aa1",
+    "pressure.csv": "38d4c23fa1341f261693e01fa1555585a2d2d9a6b39adc109adcac4fb078bd38",
+    "pulses.csv": "88bf54535c153f4c7399e4d263bb4952fa0529fb7bbd1fbdd9e3541ed9260255",
+    "tracers.csv": "deb9849717c65ab38f4f1c4fdef5c1131d7f9f767ed6bc58a4d391a44c29b61c"
+  },
+  "field_primary": {
+    "estimate": [
+      0.92014359802926,
+      -0.0038159964491461364,
+      -0.002894741992384938,
+      0.5117086715371271
+    ],
+    "hi": [
+      1.010666869855223,
+      0.0017517487270443692,
+      0.02651116150830129,
+      0.6501848494180019
+    ],
+    "lo": [
+      0.8372942115262395,
+      -0.009513593587977388,
+      -0.03373041115898098,
+      0.3797395063445226
+    ],
+    "meets": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "supported": false,
+    "variables": [
+      "outer ratio",
+      "global pp",
+      "inner pp",
+      "central pp"
+    ],
+    "wins": 118
+  },
+  "gaia_brier": [
+    {
+      "brier": 0.1951324127352537,
+      "cut": 30,
+      "events": 44125,
+      "method": "constant",
+      "n": 183115
+    },
+    {
+      "brier": 0.18425762114509067,
+      "cut": 30,
+      "events": 44125,
+      "method": "edge",
+      "n": 183115
+    },
+    {
+      "brier": 0.18357106836595946,
+      "cut": 30,
+      "events": 44125,
+      "method": "trend",
+      "n": 183115
+    },
+    {
+      "brier": 0.1826421419220872,
+      "cut": 30,
+      "events": 44125,
+      "method": "network",
+      "n": 183115
+    },
+    {
+      "brier": 0.18289907724203278,
+      "cut": 30,
+      "events": 44125,
+      "method": "direct",
+      "n": 183115
+    },
+    {
+      "brier": 0.1828991962615712,
+      "cut": 30,
+      "events": 44125,
+      "method": "distilled",
+      "n": 183115
+    },
+    {
+      "brier": 0.1828684730993076,
+      "cut": 30,
+      "events": 44125,
+      "method": "teacher_choice",
+      "n": 183115
+    }
+  ],
+  "gaia_gap": [
+    {
+      "method": "constant",
+      "n": 645125,
+      "nll": 2.01301814515774
+    },
+    {
+      "method": "interpolate",
+      "n": 645125,
+      "nll": 1.9941406513515227
+    },
+    {
+      "method": "mixture",
+      "n": 645125,
+      "nll": 2.0134921233839065
+    },
+    {
+      "method": "linear",
+      "n": 645125,
+      "nll": 1.9962425851631098
+    },
+    {
+      "method": "quadratic",
+      "n": 645125,
+      "nll": 1.9962311708333267
+    },
+    {
+      "method": "signed",
+      "n": 645125,
+      "nll": 1.9962285142019829
+    },
+    {
+      "method": "cvfm",
+      "n": 645125,
+      "nll": 1.9962392054630476
+    }
+  ],
+  "pulse_primary": [
+    {
+      "baseline": "cbe",
+      "case": "pulse",
+      "count": 48,
+      "dt": 0.0625,
+      "hi": 2.7282505462139492,
+      "left": 1.2193188238695629e-06,
+      "lo": 2.4205469126734527,
+      "method": "DKD",
+      "model": "full",
+      "ratio": 2.567777404829084,
+      "right": 4.6352310106679753e-07,
+      "wins": 0
+    },
+    {
+      "baseline": "cbe",
+      "case": "pulse",
+      "count": 48,
+      "dt": 0.0625,
+      "hi": 4.080035453920743,
+      "left": 2.166843328009865e-06,
+      "lo": 3.8645016168875137,
+      "method": "KDK",
+      "model": "full",
+      "ratio": 3.96826560676921,
+      "right": 5.628293146932817e-07,
+      "wins": 0
+    },
+    {
+      "baseline": "omit",
+      "case": "pulse",
+      "count": 48,
+      "dt": 0.0625,
+      "hi": 7.095900379835754e-05,
+      "left": 1.2272424080902543e-06,
+      "lo": 6.357194852938055e-05,
+      "method": "DKD",
+      "model": "partial",
+      "ratio": 6.719574742767608e-05,
+      "right": 0.01778014382128992,
+      "wins": 48
+    }
+  ],
+  "s117_manifests": {
+    "I": "80ae5d8094ffa4d12c2521c2ab211dcd840c2faba47f4ccb8f5343396212ca6e",
+    "II": "166995eaae3b94d43a7d3514c7c4b3673f64d858dd5f5b3f63b7f315f70732bb"
+  },
+  "source_sha256": {
+    "I/field/scores.csv": "0ef8bb27718907071694a5bf820c9488d79f500ba9165f4add877315bccad361",
+    "I/field/summary.json": "d558a4b025792d1251b7ec0e6454eee3f8bd554375487fb845cc6851c3dc8ce4",
+    "I/gaia/summary.json": "9290de0d71f761313437bcca70199f20ed5ed1fb8f2e173512ac78ae3e2a8b22",
+    "I/observed/scores.csv": "1feb164efaead62fe25599ec859311617238f040958f3f0089067aa3aa947a45",
+    "I/tracers/bridge_scores.csv": "fd977e56bcb0116e58937ccc1073b6babf3f70cb6e8f8320e6d5f8916aaa70dd",
+    "I/tracers/scores.csv": "328a8a08358f9c5ce04a973f3d81a1b6109ccda1858ce602d9ec8be9b1cf8996",
+    "II/recovery/exhaustive_fit.json": "acb1782007561e7f67b4a45747ff27d9addcb759b51812c6018ab463b861d122",
+    "II/resolution/correction_scores.csv": "33f7777c9d4dd0263647629172b614c7d72f48da525982b642d98e773fc515f9",
+    "II/resolution/scores.csv": "dd123e9c16dfbf71186b9f93f0652fc7a72ad4e5b5f93cb8797cbc98cb3b4323",
+    "II/resolution/summary.json": "10f85582d74d4127412c2f1f9eec3e3227c946cf783453e253930d98c2827afa",
+    "II/time/scores.csv": "f03aaa3134731a8c3a562fce833a7e3cb54dbd738d155f30edf78ef986b04679"
+  },
+  "tide": {
+    "coefficient": -0.17999721214453157,
+    "indices": [
+      0,
+      3,
+      7
+    ]
+  }
+}
