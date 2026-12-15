@@ -1,10 +1,15 @@
-# NATHALIA STELLAR
-
-[![Verificaciones científicas](https://github.com/davidlovesyou/nathalia-stellar/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/davidlovesyou/nathalia-stellar/actions/workflows/check.yml) · [Python 3.11+](pyproject.toml) · [MIT](LICENSE) · [CC BY 4.0](NOTICE.md)
+<picture>
+  <source media="(max-width: 800px)" srcset="docs/results.es.narrow.png">
+  <img width="100%" src="docs/results.es.png" alt="Nathalia Stellar. Simulaciones estelares. El error mediano de fuerza baja del 5,76 % al 0,66 % fuera de la zona de ajuste y del 6,06 % al 3,03 % en una franja sin datos con detección uniforme. Incluir la marea mejoró los 48 pronósticos frente a omitirla.">
+</picture>
 
 **[David Cartagena](https://orcid.org/0009-0003-4138-0919)** · Investigador independiente · [English](README.md) · [DOI del software](https://doi.org/10.5281/zenodo.25234654)
 
-¿Hasta dónde podemos predecir la gravedad más allá de la última medición? Nathalia Stellar es una biblioteca de Python que permite encontrar ecuaciones compactas, estimar fuerzas en zonas sin observaciones y recuperar aceleraciones de marea a partir del movimiento colectivo de las estrellas.
+[![Verificaciones científicas](https://github.com/davidlovesyou/nathalia-stellar/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/davidlovesyou/nathalia-stellar/actions/workflows/check.yml) · [Python 3.11+](pyproject.toml) · [MIT](LICENSE) · [CC BY 4.0](NOTICE.md)
+
+**Nathalia Stellar** es una biblioteca de Python para descubrir ecuaciones de gravedad vertical, reconstruir el campo en zonas sin observaciones y recuperar fuerzas de marea a partir del movimiento colectivo de las estrellas.
+
+*La imagen muestra la altura y la velocidad vertical de 73.728 estrellas simuladas. Los trazos siguen una selección de ellas durante 24 millones de años.* [Cómo se generó](evidence/preview.py)
 
 ## Tres resultados en simulaciones estelares
 
