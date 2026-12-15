@@ -35,7 +35,9 @@ Cada punto representa un campo o una simulación. Los rombos indican las mediana
 
 ## Leer las dos prepublicaciones
 
-**Edición S118** · [Guía de revisión](papers/README.md) · [Citas](papers/references.bib)
+**Edición S119** · [Guía de revisión](papers/README.md) · [Citas](papers/references.bib)
+
+**Qué añade S119.** Una [prueba de concavidad](evidence/S119/shape/) demuestra por qué una capa desplazada permite superar el límite de cualquier fuerza cóncava en **22 de 72 campos simulados**, con los mismos casos en tres mallas. El [análisis de las mareas](evidence/S119/transport/) muestra cuándo las observaciones colectivas permiten separar los tres coeficientes del modelo y cómo influye el paso de tiempo.
 
 Los manuscritos aún no han pasado por revisión por pares. Los PDF en español son traducciones de los originales en inglés. La [guía de reproducción](docs/reproduce.md) explica cómo repetir el ensayo de 216 campos desde las semillas con los archivos S117.
 

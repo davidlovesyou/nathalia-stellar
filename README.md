@@ -35,7 +35,9 @@ Each point is one simulated field or launch. Diamonds show medians. Lower errors
 
 ## Read the two preprints
 
-**Edition S118** · [Guide for reviewers](papers/README.md) · [Citations](papers/references.bib)
+**Edition S119** · [Guide for reviewers](papers/README.md) · [Citations](papers/references.bib)
+
+**New in S119.** A [shape test](evidence/S119/shape/) shows how adding a displaced layer beat the best possible concave force in **22 of 72 simulated fields**, the same cases on all three grids. A [tidal analysis](evidence/S119/transport/) shows when population measurements separate the model’s three coefficients and how the time step affects their estimates.
 
 The two manuscripts are preprints. The Spanish PDFs translate the same studies. The [reproduction guide](docs/reproduce.md) explains how to repeat the 216-field comparison from seeds with the original S117 archives.
 
