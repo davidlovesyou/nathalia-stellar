@@ -1,0 +1,138 @@
+{
+  "archive": "Nathalia_Stellar_I_S117_Supplement_David_Cartagena.zip",
+  "doi": "10.5281/zenodo.25235667",
+  "sha256": "183b53d061ec388b98f205c36e40bfb97681898b046c1b72bd8519d77a946997",
+  "analysis": "retrospective",
+  "unit": "percentage points",
+  "nominal_fields": 72,
+  "nominal": {
+    "shifted": {
+      "old": 19,
+      "free": 22,
+      "origin": 22
+    },
+    "network": {
+      "old": 50,
+      "free": 52,
+      "origin": 52
+    },
+    "interpolation": {
+      "old": 31,
+      "free": 33,
+      "origin": 34
+    }
+  },
+  "by_family": {
+    "shelf": {
+      "shifted": {
+        "old": 4,
+        "free": 6,
+        "origin": 6
+      },
+      "network": {
+        "old": 18,
+        "free": 19,
+        "origin": 19
+      },
+      "interpolation": {
+        "old": 7,
+        "free": 9,
+        "origin": 9
+      }
+    },
+    "upper": {
+      "shifted": {
+        "old": 15,
+        "free": 16,
+        "origin": 16
+      },
+      "network": {
+        "old": 32,
+        "free": 33,
+        "origin": 33
+      },
+      "interpolation": {
+        "old": 24,
+        "free": 24,
+        "origin": 25
+      }
+    }
+  },
+  "accepted_nominal": 72,
+  "additional_ids": [
+    150,
+    178,
+    258
+  ],
+  "nominal_ids": [
+    150,
+    151,
+    162,
+    165,
+    174,
+    178,
+    252,
+    254,
+    258,
+    261,
+    264,
+    265,
+    266,
+    268,
+    269,
+    271,
+    274,
+    277,
+    278,
+    285,
+    286,
+    287
+  ],
+  "min_abs_margin_pp": 0.00033999145929,
+  "max_interval_pp": "0.00000000000055",
+  "max_interval_origin_pp": "0.00000000000072",
+  "max_interval_all_grids_pp": "0.00000000000134",
+  "wins_against_extended": {
+    "network": 72,
+    "interpolation": 45,
+    "direct": 0
+  },
+  "max_archived_score_delta_pp": 0.0,
+  "meshes": [
+    {
+      "points": 801,
+      "spacing_pc": 1.0,
+      "hits": 22,
+      "lost": [],
+      "added": []
+    },
+    {
+      "points": 1601,
+      "spacing_pc": 0.5,
+      "hits": 22,
+      "lost": [],
+      "added": []
+    },
+    {
+      "points": 3201,
+      "spacing_pc": 0.25,
+      "hits": 22,
+      "lost": [],
+      "added": []
+    }
+  ],
+  "force_vs_exact": {
+    "e800": {
+      "force_median": 0.508042940571475,
+      "exact_median": 0.568819292783315,
+      "force_wins": 43,
+      "pairs": 72
+    },
+    "e_out": {
+      "force_median": 2.8598244620274356,
+      "exact_median": 2.029250393768905,
+      "force_wins": 16,
+      "pairs": 72
+    }
+  }
+}

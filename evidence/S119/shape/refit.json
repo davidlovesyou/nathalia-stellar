@@ -1,0 +1,8 @@
+{
+  "field_condition_pairs": 720,
+  "decision_matches": 720,
+  "max_delta_pp": 0.0,
+  "max_direct_delta_pp": 0.0,
+  "max_shifted_delta_pp": 0.0,
+  "within_tolerance": true
+}
