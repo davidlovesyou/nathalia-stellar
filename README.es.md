@@ -68,6 +68,8 @@ La primera salida corresponde a una ecuación archivada del campo 72. A 1 kpc, l
 | Regenerar las cuatro filas de la tabla 1 del segundo artículo | `python examples/tides.py --table` |
 | Ejecutar las pruebas de la biblioteca | `python -m unittest discover -s tests -v` |
 
+**Archivos abiertos** · [Artículo I · Pesos neuronales y ecuaciones](https://doi.org/10.5281/zenodo.25235667) · [Artículo II · Ajustes de marea y simulaciones](https://doi.org/10.5281/zenodo.25235675)
+
 La [guía de reproducción](docs/reproduce.md) explica qué se recalcula desde cero y qué depende de los dos suplementos originales. Una nueva búsqueda individual puede seleccionar coeficientes distintos a los del lote histórico. Las comprobaciones de los artículos emplean las expresiones archivadas.
 
 Consulta la [cita del software](CITATION.cff), las [referencias de los dos artículos](papers/references.bib) y las [condiciones de reutilización](NOTICE.md).

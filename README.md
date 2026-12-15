@@ -70,6 +70,8 @@ The first example evaluates a stored equation for field 72. At 1 kpc it gives a 
 | Regenerate all four fits in Paper II, Table 1 | `python examples/tides.py --table` |
 | Run the focused software tests | `python -m unittest discover -s tests -v` |
 
+**Open research archives** · [Paper I · Network weights and equations](https://doi.org/10.5281/zenodo.25235667) · [Paper II · Tidal fits and simulations](https://doi.org/10.5281/zenodo.25235675)
+
 For the original coefficients, simulation inputs, additional controls and complete numerical checks, see the [reproduction guide](docs/reproduce.md). Fresh single-field searches and archived batch fits use different random streams. The two kinds of result are explicitly separated.
 
 ## Citation and reuse
