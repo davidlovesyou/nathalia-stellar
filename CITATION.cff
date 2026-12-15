@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this software and the relevant Nathalia Stellar preprint in papers/references.bib."
+title: "Nathalia Stellar"
+type: software
+version: "0.1.0"
+authors:
+  - family-names: Cartagena
+    given-names: David
+    affiliation: Independent Researcher
+license: MIT
+abstract: >-
+  Research software for fitting compact vertical force profiles and
+  reconstructing time-dependent tides from simulated stellar populations.
+  The repository includes examples and a compact numerical audit of the
+  two Nathalia Stellar preprints.
+keywords:
+  - stellar dynamics
+  - gravitational acceleration
+  - equation discovery
