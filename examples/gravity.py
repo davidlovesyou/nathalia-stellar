@@ -5,7 +5,7 @@ import numpy as np
 from nathalia_stellar.gravity import CartagenaVerticalForceModel as CVFM
 
 
-# Exact teacher-derived row for field 72, nominal noise, Paper I §5.
+# Exact teacher-derived row for field 72, nominal noise, Paper I §4 (page 5).
 FIELD_72 = {
     "coeff": [96.39164947719222, 321.8151354812288, 2894.3161783451787, 11.144651096990607],
     "ops": [["atan"], ["atan", "tanh"], ["erf"]],
