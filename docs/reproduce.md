@@ -1,6 +1,6 @@
 # Reproduce the two studies
 
-The [S118 preprints](../papers/README.md) use the S117 numerical archives. The four PDFs are two studies in English and Spanish. The tagged [software v0.1.0](https://doi.org/10.5281/zenodo.25234654) preserves the original release. Use this checkout for the additional clean training test in section 4.
+The [S119 preprints](../papers/README.md) use the S117 numerical archives. The four PDFs are two studies in English and Spanish. The tagged [software v0.1.0](https://doi.org/10.5281/zenodo.25234654) preserves the original release. Use this checkout for the additional clean training test in section 4.
 
 ## 1. Check the reported numbers offline
 
@@ -73,3 +73,20 @@ python -I -B evidence/retrain.py archives --refit --jobs 6
 Training starts without the stored weights. It uses six batches of 36 nominal-noise challenge fields. After both equation searches, the script compares the selected weights, operators, coefficients, scales and exterior errors with their archived counterparts. See [the reference log](../evidence/verification.txt) for the 216 matching networks, 432 equations and 1,944 error values. This check is sensitive to optimizer and numerical library differences across machines. The ten-condition archive contains more fits than this targeted rerun.
 
 The two velocity analyses restart from aggregate counts. The tidal audit verifies the inputs and the fitted operators. A false flag in the velocity results means that a pre-specified scientific criterion was missed. The numerical replay checks whether that outcome was reproduced.
+
+## 5. Reproduce the S119 extensions
+
+Use `python -I -B tests/test_s119.py` after installing NumPy for a quick, offline cross-check. It reads the supplied tables, checks the sets of fields and the two possible gravitational profiles, solves 24 stacked least-squares problems and evaluates the coefficient identity in Paper II. These checks also run in the repository test suite.
+
+To regenerate the evidence from the two original ZIPs in `archives/`, use the dependencies in [requirements-replay.txt](../requirements-replay.txt) and run the following commands from the root.
+
+```sh
+python -I -B evidence/S119/shape/test_audit.py
+python -I -B evidence/S119/shape/audit.py archives --out rebuilt/shape --refit
+python -I -B evidence/S119/transport/centroids.py archives/Nathalia_Stellar_II_S117_Supplement_David_Cartagena.zip --out rebuilt/transport
+```
+
+- **Paper I, pp. 10–12 and 19–20.** [Shape constraints](../evidence/S119/shape/) provides the two certificates, per-field decisions and ten input conditions. The 720 refits repeat direct and displaced fits. They use the archived neural weights for comparison. To rebuild Figures 7 and 8, install ReportLab and run `python -I -B evidence/S119/shape/figures.py --data rebuilt/shape --out figures`.
+- **Paper II, pp. 14–15.** [Population means](../evidence/S119/transport/) regenerates 15 starting populations at three integration steps. The 1,080 windows share tracers. Compare the coefficient errors and condition numbers in Table 8 with `centroid_fits.json`.
+
+S119 adds retrospective calculations to the original experiments. The S117 dataset DOIs resolve to their frozen inputs. For the added calculations record the commit of the checkout used, along with Python and dependency versions.

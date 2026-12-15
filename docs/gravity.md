@@ -75,3 +75,7 @@ The search retains the pair with minimum selection loss and tests 16 additions r
 The standalone search uses the nonnegative integer `seed` in two NumPy random streams, `[11317, seed, 0]` and `[11319, seed, 0]`. The study advanced those streams over groups of 36 fields. A new one-field search can select a different expression even with the same data. Numerical libraries can also affect optimization. Use the archived records for the exact manuscript coefficients.
 
 In the benchmark, both equation routes commonly improved on the neural prediction beyond 0.8 kpc. The planned test did not establish a further benefit from neural extraction over direct fitting. The precision of a force prediction alone cannot establish uniqueness of the underlying expression or identify the true Galactic mass density.
+
+## When displaced layers change the answer
+
+A nonnegative sum of increasing concave functions can only bend downwards. The extended model allows a local rise in slope by adding a shifted term. [Figures 7 and 8](../papers/paper-I.pdf) compare the result with the lowest possible error for **any** concave sequence on each grid. The [field table](../evidence/S119/shape/fields.csv) gives both witnesses for the optimal error and the [replay](../evidence/S119/shape/) checks the same 22 cases at three spacings. Near the plane, a lower force error can coexist with a less accurate slope.

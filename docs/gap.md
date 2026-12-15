@@ -1,6 +1,6 @@
 # Infer a force across a missing height interval
 
-[Paper I](../papers/paper-I.pdf), pp. 12–14 · [Example](../examples/gap.py) · [Implementation](../src/nathalia_stellar/tracers.py)
+[Paper I](../papers/paper-I.pdf), pp. 14–16 and 19–20 · [Example](../examples/gap.py) · [Implementation](../src/nathalia_stellar/tracers.py)
 
 The question here is how to estimate an **average field** between two observed regions. The inputs are stellar counts and velocity moments from outside the gap. Individual missing stellar positions or velocities remain unknown.
 
@@ -49,3 +49,7 @@ The exploratory option `pressure=True` adds a weighted estimate of the potential
 `python examples/gap.py` uses field 80, the first challenge field in the follow-up. With uniform detection this individual field got worse, from 2.06% error to 2.97%. With uncorrected thinning the pressure fit reached 41.13% error. Accounting for detection on the same observations reduced it to 2.47%.
 
 Across [all 240 follow-up fields](../evidence/pressure.csv) under uniform selection, the median fell from 6.06% to 3.03%. Under unequal detection without a correction, the added constraint made all 240 cases worse. These are controlled simulations. Interpretation of real survey gaps requires a credible selection model.
+
+## Why a gap can admit more than one force
+
+Paper I, Figure 11, constructs two twice continuously differentiable potentials with positive plane-parallel density and the same exterior likelihood. Both give the same force at 350 pc and their gradients differ by a factor of nine. For two possible positive targets x and y, the best common prediction under worst relative error is the harmonic mean 2xy/(x+y). The [exact arithmetic check](../tests/test_s119.py) gives a minimum worst error of 7.5% for the force at 300 pc and 80% for the gradient at 350 pc for this pair. These are bounds for the constructed pair, distinct from the median over 240 simulated fields.
