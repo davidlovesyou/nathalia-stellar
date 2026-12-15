@@ -28,7 +28,10 @@ python examples/tides.py --table
 
 ## 3. Compare with the full scientific archives
 
-The versioned supplements are separate from the compact checkout. Obtain these exact files from the S117 release materials. Put both in an `archives/` directory. Until those archives are deposited, this stage requires the author's copies. No external identifier has been assigned here.
+Download both ZIPs from the open Zenodo records and keep their original file names in an `archives/` directory. The archive links identify the data used by the two studies. Cite the [software version](https://doi.org/10.5281/zenodo.25234654) separately.
+
+- [Paper I · Vertical gravity](https://doi.org/10.5281/zenodo.25235667) includes 2,880 neural parameter vectors, one selected state of 321 weights for each field and condition, in `field/runs/*_ann.json`. The fitted equations in `field/equations.jsonl` can be evaluated independently of these weights. The earlier single-field pilot in `motivation/` has scores and expressions only. The velocity fits can be rebuilt from aggregate counts.
+- [Paper II · Tidal accelerations](https://doi.org/10.5281/zenodo.25235675) includes simulated population generators, the fitted operators and calibration controls. The historical static experiment starts with the 1,152 supplied force specifications in `bridge/forces.csv`. Replaying the forecasts is distinct from retraining the earlier force estimators.
 
 | Archive | SHA-256 |
 |---|---|
