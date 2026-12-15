@@ -1,8 +1,10 @@
 # NATHALIA STELLAR
 
+[![Verificaciones científicas](https://github.com/davidlovesyou/nathalia-stellar/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/davidlovesyou/nathalia-stellar/actions/workflows/check.yml) · [Python 3.11+](pyproject.toml) · [MIT](LICENSE) · [CC BY 4.0](NOTICE.md)
+
 **Gravedad vertical y dinámica estelar** · David Cartagena, investigador independiente · [English](README.md)
 
-Esta biblioteca reúne el código, los ejemplos y las comprobaciones de dos prepublicaciones científicas pendientes de revisión por pares. Los documentos en español son traducciones de lectura de los originales en inglés.
+Esta biblioteca reúne el código, los ejemplos y las comprobaciones de dos prepublicaciones científicas que aún no han pasado por revisión por pares. Los documentos en español son traducciones de lectura de los originales en inglés.
 
 | Estudio | Artículo | Qué puedes comprobar |
 |---|---|---|

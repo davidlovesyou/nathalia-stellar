@@ -1,8 +1,10 @@
 # NATHALIA STELLAR
 
+[![Scientific checks](https://github.com/davidlovesyou/nathalia-stellar/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/davidlovesyou/nathalia-stellar/actions/workflows/check.yml) · [Python 3.11+](pyproject.toml) · [MIT](LICENSE) · [CC BY 4.0](NOTICE.md)
+
 **Vertical gravity and stellar tides** · David Cartagena, Independent Researcher · [Español](README.es.md)
 
-Estimate a vertical force from noisy measurements, reconstruct a missing height interval from stellar motions, or recover a time-dependent acceleration from snapshots of a population. This repository accompanies two **preprints awaiting peer review**. It contains the methods, working examples and numerical checks for readers of those papers.
+Estimate a vertical force from noisy measurements, reconstruct a missing height interval from stellar motions, or recover a time-dependent acceleration from snapshots of a population. Explore the methods and check the numerical results from two **preprints**. Both studies are currently unreviewed.
 
 | Read the study | Run the method | Inspect the evidence |
 |---|---|---|

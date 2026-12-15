@@ -3,6 +3,9 @@ message: "Please cite this software and the relevant Nathalia Stellar preprint i
 title: "Nathalia Stellar"
 type: software
 version: "0.1.0"
+date-released: 2026-12-15
+repository-code: "https://github.com/davidlovesyou/nathalia-stellar"
+url: "https://github.com/davidlovesyou/nathalia-stellar"
 authors:
   - family-names: Cartagena
     given-names: David
