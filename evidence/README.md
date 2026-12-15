@@ -1,6 +1,8 @@
 # Recompute the headline comparisons
 
-From the repository root run `python evidence/check.py` with Python 3.11 or later. The script reads six small tables, checks their SHA-256 digests and recomputes the paired comparisons. It needs no additional packages or downloads. A pass means the archived S117 scores agree with the two [S118 preprints](../papers/README.md), including comparisons that missed their planned thresholds. To train the 216 nominal-noise challenge networks from scratch, see the [full instructions](../docs/reproduce.md) and [reference run](verification.txt).
+From the repository root run `python evidence/check.py` with Python 3.11 or later. The script reads six small tables, checks their SHA-256 digests and recomputes the paired comparisons. It needs no additional packages or downloads. A pass means the archived S117 scores agree with the two [S119 preprints](../papers/README.md), including comparisons that missed their planned thresholds. To train the 216 nominal-noise challenge networks from scratch, see the [full instructions](../docs/reproduce.md) and [reference run](verification.txt).
+
+The S119 additions have separate checks. [Shape constraints](S119/shape/) explains the two bounds for 19 and 22 cases. [First moments](S119/transport/) reproduces the 24 fits from the time windows. Run `python -I -B tests/test_s119.py` with NumPy from the repository root to check both sets of supplied results. See [section 5](../docs/reproduce.md) for the full replay.
 
 The tables retain every comparator used in the checks, including the losing cases. Each row is a measurement. Several rows can describe the same physical system. The checks pair by identifier and count strict reductions in error. Ties contribute zero wins to either side.
 
