@@ -1,4 +1,4 @@
-"""Nathalia Stellar. Research code for the two S117 preprints."""
+"""Nathalia Stellar. Research code for the two stellar dynamics preprints."""
 
 from .gravity import CartagenaVerticalForceModel
 from .neural import NeuralPotential, fit_teacher
