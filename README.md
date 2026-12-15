@@ -35,7 +35,9 @@ Each point is one simulated field or launch. Diamonds show medians. Lower errors
 
 ## Read the two preprints
 
-The manuscripts have not yet undergone peer review. The Spanish PDFs are translations of the same studies.
+**Edition S118** · [Guide for reviewers](papers/README.md) · [Citations](papers/references.bib)
+
+The two manuscripts are preprints. The Spanish PDFs translate the same studies. The [reproduction guide](docs/reproduce.md) explains how to repeat the 216-field comparison from seeds with the original S117 archives.
 
 | Study | Paper | Methods and evidence |
 |---|---|---|

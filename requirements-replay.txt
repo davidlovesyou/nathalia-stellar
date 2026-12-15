@@ -1,3 +1,4 @@
 # Numerical versions used to check the archived fits with Python 3.11.13
 numpy==2.3.0
 scipy==1.15.2
+threadpoolctl==3.6.0

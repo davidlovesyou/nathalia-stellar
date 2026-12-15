@@ -35,7 +35,9 @@ Cada punto representa un campo o una simulación. Los rombos indican las mediana
 
 ## Leer las dos prepublicaciones
 
-Los manuscritos aún no han pasado por revisión por pares. Los PDF en español son traducciones de los originales en inglés.
+**Edición S118** · [Guía de revisión](papers/README.md) · [Citas](papers/references.bib)
+
+Los manuscritos aún no han pasado por revisión por pares. Los PDF en español son traducciones de los originales en inglés. La [guía de reproducción](docs/reproduce.md) explica cómo repetir el ensayo de 216 campos desde las semillas con los archivos S117.
 
 | Estudio | Artículo | Métodos y evidencia |
 |---|---|---|
