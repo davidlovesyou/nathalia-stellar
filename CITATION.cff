@@ -10,6 +10,7 @@ authors:
   - family-names: Cartagena
     given-names: David
     affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0003-4138-0919"
 license: MIT
 abstract: >-
   Nathalia Stellar is a Python library for fitting compact equations of
