@@ -2,24 +2,40 @@
 
 [![Scientific checks](https://github.com/davidlovesyou/nathalia-stellar/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/davidlovesyou/nathalia-stellar/actions/workflows/check.yml) · [Python 3.11+](pyproject.toml) · [MIT](LICENSE) · [CC BY 4.0](NOTICE.md)
 
-**Vertical gravity and stellar tides** · David Cartagena, Independent Researcher · [Español](README.es.md)
+**[David Cartagena](https://orcid.org/0009-0003-4138-0919)** · Independent Researcher · [Español](README.es.md) · [Software DOI](https://doi.org/10.5281/zenodo.25234654)
 
-Estimate a vertical force from noisy measurements, reconstruct a missing height interval from stellar motions, or recover a time-dependent acceleration from snapshots of a population. Explore the methods and check the numerical results from two **preprints**. Both studies are currently unreviewed.
+How far can a gravity model predict beyond the last measurement? Nathalia Stellar is a Python library for finding compact equations, estimating forces where observations are missing and recovering tidal accelerations from the collective motion of stars.
 
-| Read the study | Run the method | Inspect the evidence |
+## Three results from stellar simulations
+
+**Predict gravity beyond the fitted region.** With force and gradient measurements below 800 pc, the Cartagena Vertical Force Model (CVFM) extracted from a neural network reduced the median force error from **5.76% to 0.66%** between 800 and 1,200 pc. It improved on the network in **197 of 216 fields**. You can export the equation and evaluate it without the network weights. [Try the equation](examples/gravity.py)
+
+**Estimate gravity across a 200 pc gap.** With all observations between 250 and 450 pc withheld, a pressure constraint from stars on either side cut the median error from **6.06% to 3.03%** in an exploratory test with uniform detection. The number of fields within 5% error rose from **98 to 207 out of 240**. [Reconstruct the gap](examples/gap.py)
+
+**Recover a tidal force without tracking individual stars.** With a known background and time signal, the model recovered a coupling of **−0.1799972** for an injected **−0.18** from clean population snapshots. Including the recovered term improved all **48 double-pulse forecasts** over omitting it at the fine time step. [Run the recovery](examples/tides.py)
+
+<details>
+<summary><strong>Explore the comparison plot, controls and limits</strong></summary>
+
+![Median force error for the network, extracted and directly fitted equations, and forecast errors for four tidal models.](docs/comparisons.png)
+
+Each point is one simulated field or launch. Diamonds show medians. Lower errors lie to the left. The panels use different metrics and logarithmic scales. [Data and definitions](evidence/README.md) · [Plot code](evidence/plot.py)
+
+- **Two ways to fit CVFM.** Direct fitting also beat the network in 197 of 216 fields, with a median error of 0.732%. The “Matched CPU” row is a direct CVFM fit given about the same CPU time as training and extraction. It reached **0.587%**. The planned comparison did not establish an extra benefit from neural training.
+- **Evaluation cost.** After fitting, querying force and gradient at 4,801 heights per field gave a median paired speedup of **9.79×** for the extracted CVFM over the network on one CPU thread of the test machine. See [Paper I, Table 4](papers/paper-I.pdf).
+- **Selection matters.** In a separate sample with unequal detection, the uncorrected pressure constraint worsened all 240 estimates. Accounting for the known detection probabilities restored the gain in 197 cases. The Gaia DR4 checks measured velocity predictions. The network and histogram interpolation led their respective tasks.
+- **What was supplied.** When given the correct spatial form of the tide, fitting only its amplitude improved all 48 forecasts again. With full force information, comparisons with canonical collisionless transport depend on step size and update order.
+
+</details>
+
+## Read the two preprints
+
+The manuscripts have not yet undergone peer review. The Spanish PDFs are translations of the same studies.
+
+| Study | Paper | Methods and evidence |
 |---|---|---|
-| **I** · [Compact equations predict vertical gravity beyond the fitted region](papers/paper-I.pdf) | [Force equations](docs/gravity.md) · [Missing observations](docs/gap.md) | [216 challenge fields](evidence/fields.csv) · [Pressure experiment](evidence/pressure.csv) |
-| **II** · [Recovering tidal accelerations from the collective motion of simulated stars](papers/paper-II.pdf) | [Tidal recovery and forecasting](docs/tides.md) | [48 pulse launches](evidence/pulses.csv) · [Calibration](evidence/correction.csv) |
-
-## What the experiments show
-
-![Median force error on simulated fields fell from 5.757 percent for the network to 0.662 percent for the extracted equation. Recovering the tide improved on omission. The amplitude-only control did better still.](docs/comparisons.png)
-
-Each dot is a simulated field or launch. Diamonds and labels give medians. Smaller errors lie to the left. Vertical jitter separates overlapping points. The panels have different metrics and logarithmic scales. [Data and definitions](evidence/README.md) · [Plot source](evidence/plot.py)
-
-**I · Extrapolation.** With measurements below 800 pc, the extracted equation beat its parent network in 197 of 216 fields from 800 to 1,200 pc. Directly fitting the same family also won 197 times. The planned comparison between routes did not establish an extra benefit from training the network. The Gaia DR4 development checks concern stellar velocities. Their best scores came from the network and histogram interpolation, respectively.
-
-**II · Recovery.** A search over 13 candidate terms recovered a coupling of −0.1799972 for an injected −0.18 with a known background and temporal driver. Recovery beat omission on all 48 clean double-pulse launches at the fine step. Giving the correct spatial form and fitting only its amplitude improved all 48 again. The comparison with full-force collisionless transport depends on step size and update order.
+| **I** · Compact equations predict vertical gravity beyond the fitted region | [English](papers/paper-I.pdf) · [Español](papers/paper-I.es.pdf) | [Equations](docs/gravity.md) · [Discovery](examples/discovery.py) · [Missing observations](docs/gap.md) · [Field errors](evidence/fields.csv) · [Pressure](evidence/pressure.csv) |
+| **II** · Recovering tidal accelerations from the collective motion of simulated stars | [English](papers/paper-II.pdf) · [Español](papers/paper-II.es.pdf) | [Dynamics](docs/tides.md) · [Forecasts](evidence/pulses.csv) · [Calibration](evidence/correction.csv) |
 
 ## Start with a numerical check
 
